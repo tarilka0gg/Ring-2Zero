@@ -221,9 +221,9 @@ impl DiffDetector {
 
                     // Compute send interval
                     let interval = if is_dynamic {
-                        config.target_fps.get() / config.dynamic_tile_fps.get()
+                        config.target_fps.get() / config.dynamic_tile_fps
                     } else {
-                        config.target_fps.get() / config.static_tile_fps.get()
+                        config.target_fps.get() / config.static_tile_fps
                     };
 
                     // Check if sending is required

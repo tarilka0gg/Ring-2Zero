@@ -132,7 +132,7 @@ impl Config {
     pub fn frame_duration(&self) -> std::time::Duration {
         // Nanosecond precision: whole milliseconds would turn 60 FPS into
         // 16ms (62.5 FPS) and drift further for any rate not dividing 1000.
-        std::time::Duration::from_nanos(1_000_000_000 / self.target_fps.get())
+        std::time::Duration::from_nanos(1_000_000_000 / self.target_fps)
     }
 
     /// The tile grid for a `width`×`height` frame.
